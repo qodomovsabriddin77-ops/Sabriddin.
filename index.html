@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Qadomov Sabriddin | Portfolio</title>
+  
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <!-- AOS (Animate On Scroll) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background: #0d1117;
+      color: #fff;
+      line-height: 1.6;
+    }
+
+    header {
+      text-align: center;
+      padding: 60px 20px;
+      background: linear-gradient(135deg, #007bff, #00d4ff);
+      color: white;
+      animation: fadeIn 2s ease-in-out;
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+      font-weight: 600;
+    }
+
+    header p {
+      font-size: 1.2rem;
+      opacity: 0.9;
+    }
+
+    section {
+      padding: 60px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: #161b22;
+      border-radius: 10px;
+      padding: 25px;
+      text-align: center;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 8px 25px rgba(0,0,0,0.4);
+    }
+
+    .card h3 {
+      color: #00d4ff;
+      margin-bottom: 10px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 40px 10px;
+      background: #161b22;
+    }
+
+    footer a {
+      color: #00d4ff;
+      margin: 0 15px;
+      font-size: 1.5rem;
+      transition: color 0.3s;
+    }
+
+    footer a:hover {
+      color: #007bff;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(-30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+
+  <header data-aos="fade-down">
+    <h1>Qadomov Sabriddin</h1>
+    <p>Frontend Developer | Web Creator</p>
+  </header>
+
+  <section data-aos="fade-up">
+    <h2 style="text-align:center; margin-bottom:30px; color:#00d4ff;">Loyihalarim</h2>
+    <div class="projects">
+      <div class="card" data-aos="zoom-in">
+        <h3>Ansor Med</h3>
+        <p>Tibbiyot xizmatlarini avtomatlashtiruvchi web platforma.</p>
+      </div>
+      <div class="card" data-aos="zoom-in" data-aos-delay="100">
+        <h3>Calculiator</h3>
+        <p>HTML, CSS, JS yordamida yaratilgan funksional kalkulyator.</p>
+      </div>
+      <div class="card" data-aos="zoom-in" data-aos-delay="200">
+        <h3>To Do</h3>
+        <p>Kunlik ishlar ro‘yxatini boshqaruvchi web ilova.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer data-aos="fade-up">
+    <h3 style="margin-bottom:15px;">Mening ijtimoiy tarmoqlarim</h3>
+    <div>
+      <a href="https://t.me/USERNAME" target="_blank"><i class="fa-brands fa-telegram"></i></a>
+      <a href="https://instagram.com/USERNAME" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+      <a href="https://github.com/USERNAME" target="_blank"><i class="fa-brands fa-github"></i></a>
+    </div>
+    <p style="margin-top:20px; font-size:0.9rem; opacity:0.7;">© 2025 Qadomov Sabriddin. Barcha huquqlar himoyalangan.</p>
+  </footer>
+
+  <!-- AOS Animation JS -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+  <script>
+    AOS.init({
+      duration: 1000,
+      once: true
+    });
+  </script>
+
+</body>
+</html>
